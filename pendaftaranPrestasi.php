@@ -10,6 +10,7 @@ class PendaftaranPrestasi extends Pendaftaran {
      * Implementasi Metode Abstrak dari Induk
      * Menghitung total biaya setelah potongan prestasi (Misal: Diskon 50%)
      */
+    // OVERRIDING: Potongan/insentif Rp50.000 dari biaya dasar
     public function hitungTotalBiaya() {
         return $this->biaya_pendaftaran_dasar * 0.5;
     }

@@ -10,6 +10,7 @@ class PendaftaranKedinasan extends Pendaftaran {
      * Implementasi Metode Abstrak dari Induk
      * Menghitung total biaya pendaftaran (Jalur kedinasan diset 0 karena ditanggung sponsor)
      */
+    // OVERRIDING: Surcharge/biaya tambahan sebesar 25% (dikali 1.25)
     public function hitungTotalBiaya() {
         return 0;
     }

@@ -7,11 +7,17 @@ class PendaftaranReguler extends Pendaftaran {
     protected $lokasi_kampus;
 
     // Implementasi Metode Abstrak
+
+    // OVERRIDING 1:
+    // Mengganti/mengimplementasikan metode hitungTotalBiaya() dari kelas induk
+    // Reguler  (Dasar: 250.000) -> Total Biaya: Rp 250.000
     public function hitungTotalBiaya() {
         // Jalur reguler membayar biaya pendaftaran dasar penuh
         return $this->biaya_pendaftaran_dasar;
     }
 
+    // OVERRIDING 2:
+    // Mengganti/mengimplementasikan metode tampilkanInfoJalur() dari kelas induk
     public function tampilkanInfoJalur() {
         return "Jalur Pendaftaran: Reguler | Prodi: {$this->pilihan_prodi} | Kampus: {$this->lokasi_kampus}";
     }
